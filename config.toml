@@ -6,6 +6,7 @@ theme = 'hugo-book'
 
 # Language Configuration
 defaultContentLanguage = "ja"
+hasCJKLanguage = true
 
 # Book configuration
 disablePathToLower = true
@@ -109,3 +110,10 @@ enableGitInfo = true
   # /!\ This is an experimental feature, might be removed or changed at any time
   # (Optional, experimental, default false) Enables a drop-down menu for translations only if a translation is present.
   BookTranslatedOnly = false
+
+[params.adsense]
+  client = 'ca-pub-3771001076408493'
+  topSlot = '9659105429'
+  inArticleSlot = '7283317619'
+  bottomSlot = '7283317619'
+  sidebarSlot = '3837585499'
