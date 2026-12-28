@@ -95,3 +95,60 @@ article :is(h1,h2,h3,h4,h5,h6) {
     font-size: 0.95rem;
   }
 }
+
+/* 広告ユニット（記事内埋め込み・控えめレイアウト） */
+.ad-unit {
+  margin: 1.25rem 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.ad-unit--top {
+  margin: 0.75rem 0 1.25rem;
+}
+
+.ad-unit--in-article {
+  margin: 1.75rem 0;
+  padding: 0.5rem 0;
+  border-top: 1px solid #eef0f2;
+  border-bottom: 1px solid #eef0f2;
+}
+
+.ad-unit--bottom {
+  margin: 1.5rem 0 0.5rem;
+}
+
+.ad-unit--sidebar {
+  margin: 1.25rem 0 0.5rem;
+}
+
+.ad-unit__label {
+  font-size: 0.7rem;
+  line-height: 1.2;
+  color: #6c757d;
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.04em;
+}
+
+/* 未配信（unfilled）時に大きな空白を残さない */
+ins.adsbygoogle[data-ad-status="unfilled"],
+.ad-unit:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
+  display: none !important;
+}
+
+/* モバイル幅（896px以下）では左サイドバー広告を完全非表示 */
+@media screen and (max-width: 56rem) {
+  .ad-unit--sidebar {
+    display: none !important;
+  }
+}
+
+/* 誤情報報告ボックス */
+.feedback-box {
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid #d1d5da;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #444;
+}
