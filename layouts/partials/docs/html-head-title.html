@@ -1,0 +1,5 @@
+{{- if .IsHome -}}
+{{ partial "docs/title" . }} | {{ .Site.Title }}
+{{- else -}}
+{{ with partial "docs/title" . }}{{ . }} | {{ end }}{{ .Site.Home.Title }} - {{ .Site.Title }}
+{{- end -}}
