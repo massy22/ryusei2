@@ -1,4 +1,6 @@
-{{- if .IsHome -}}
+{{- if .Params.seoTitle -}}
+{{ .Params.seoTitle }}
+{{- else if .IsHome -}}
 {{ partial "docs/title" . }} | {{ .Site.Title }}
 {{- else -}}
 {{ with partial "docs/title" . }}{{ . }} | {{ end }}{{ .Site.Home.Title }} - {{ .Site.Title }}
