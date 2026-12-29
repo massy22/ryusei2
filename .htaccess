@@ -67,7 +67,9 @@ RewriteCond %{QUERY_STRING} ^(.+?)\.html$
 RewriteRule ^$ docs/%1/ [R=301,NE,QSD,L]
 
 # ----------------------------------------------------
-# 5. クエリ文字列なしのURL (/ryusei2/) をリダイレクト
+# 5. 旧URLの404救済および index.html の正規化 (301)
 # ----------------------------------------------------
-RewriteCond %{QUERY_STRING} ^$
-RewriteRule ^$ index.html [R=301,L]
+RewriteRule ^virus\.html$ docs/%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9/ [R=301,NE,L]
+RewriteRule ^boss\.html$ docs/%E3%83%9C%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%A9/ [R=301,NE,L]
+RewriteCond %{THE_REQUEST} \s/ryusei2/index\.html[\s?] [NC]
+RewriteRule ^index\.html$ /ryusei2/ [R=301,L]

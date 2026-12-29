@@ -12,7 +12,7 @@ hasCJKLanguage = true
 # Book configuration
 disablePathToLower = true
 enableGitInfo = true
-disableKinds = ["taxonomy", "term"]
+disableKinds = ["taxonomy", "term", "RSS"]
 
 # Needed for mermaid/katex shortcodes
 [markup]
