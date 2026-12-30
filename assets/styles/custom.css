@@ -1,313 +1,730 @@
-/* 流星のロックマン2 モチーフ色（ベルセルク／シノビ／ダイナソー） */
+/* 流星のロックマン2 攻略まとめサイト
+   シンプル・読みやすさ重視スタイル（ライト左サイドバー＋エメラルド緑アクセント1色＋無彩色ベース） */
+
 :root {
-  /* 06: ベルセルク（雷のアンバー） */
-  --accent-berserk:  #FFBE0B;
-  /* 05: シノビ（深い翡翠グリーン） */
-  --accent-shinobi:  #1FA34A;
-  /* 07: ダイナソー（炎の深紅） */
-  --accent-dinosaur: #E33131;
-  --heading-bg-alpha: 0.10;  /* 見出しの薄い背景の不透明度 */
+  --layout-max-width: 80rem;
+  --menu-width: 15.5rem;
+  --toc-width: 15.5rem;
+
+  --sf-text: #1e293b;
+  --sf-text-strong: #0f172a;
+  --sf-text-muted: #64748b;
+  --sf-text-subtle: #475569;
+  --sf-bg: #ffffff;
+  --sf-surface: #f8fafc;
+  --sf-sidebar-bg: #f8fafc;
+  --sf-border: #e2e8f0;
+  --sf-border-strong: #cbd5e1;
+  --sf-accent: #047857;
+  --sf-accent-hover: #065f46;
+  --sf-accent-tint: rgba(4, 120, 87, 0.08);
+  --sf-accent-underline: rgba(4, 120, 87, 0.35);
+  --sf-visited: #5b21b6;
+
+  --body-font-color: var(--sf-text);
+  --color-link: var(--sf-accent);
+  --color-visited-link: var(--sf-visited);
 }
 
-/* 見出し（コンテンツ領域に限定） - Wiki 風に読みやすく */
-.article-heading,
-article :is(h1,h2,h3,h4,h5,h6) {
-  margin-top: 1.2rem;
-  margin-bottom: 0.6rem;
-  padding: 0.45rem 0.9rem;
-  border-radius: 6px;
-  line-height: 1.22;
-  scroll-margin-top: 4.5rem; /* fixed header を想定したアンカー補正 */
-  color: #0b1220; /* 見出しの基本色（本文より濃く） */
-  font-weight: 600;
-  background-clip: padding-box;
+/* 作品識別用の最上端極細ライン（3px） */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--sf-accent);
+  z-index: 20;
+  pointer-events: none;
 }
 
-/* レベル別の左ボーダーと薄い背景で視認性向上（左アクセント + 穏やかな色背景） */
-.article-heading,
-article h1 {
-  font-size: 1.8rem;
-  border-left: 4px solid var(--accent-berserk);
-  /* 背景はモチーフのLight寄り（黄系は視認性のため少しだけ濃く） */
-  background-color: rgba(255,226,138,calc(var(--heading-bg-alpha) * 1.2));
-}
-.article-heading,
-article h2 {
-  font-size: 1.5rem;
-  border-left: 4px solid var(--accent-shinobi);
-  background-color: rgba(139,234,114,var(--heading-bg-alpha));
-}
-.article-heading,
-article h3 {
-  font-size: 1.25rem;
-  border-left: 4px solid var(--accent-dinosaur);
-  background-color: rgba(255,138,122,var(--heading-bg-alpha));
-}
-.article-heading,
-article h4 {
-  font-size: 1.1rem;
-  border-left: 3px solid var(--accent-berserk);
-  background-color: rgba(255,226,138,calc(var(--heading-bg-alpha) / 1.5 * 1.2));
-}
-.article-heading,
-article h5 {
-  font-size: 1.0rem;
-  border-left: 3px solid var(--accent-shinobi);
-  background-color: rgba(139,234,114,calc(var(--heading-bg-alpha) / 1.5));
-}
-.article-heading,
-article h6 {
-  font-size: 0.95rem;
-  border-left: 2px solid var(--accent-dinosaur);
-  background-color: rgba(255,138,122,calc(var(--heading-bg-alpha) / 2));
-  font-weight: 600;
+/* 日本語タイポグラフィ最適化 */
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--sf-text);
+  background-color: var(--sf-bg);
+  letter-spacing: 0.01em;
+  font-feature-settings: "pkna" 1;
 }
 
-/* 見出しのパーマリンク（アンカー）表示：普段は隠し、ホバーで表示。キーボード操作にも対応 */
-.article-heading .header-anchor,
-article :is(h1,h2,h3,h4,h5,h6) .header-anchor {
-  opacity: 0;
-  margin-left: 0.5rem;
-  transition: opacity .14s ease-in-out;
-  color: #334155; /* 目立ちすぎない落ち着いた色 */
-  text-decoration: none;
-  font-size: 0.85em;
-}
+/* PC 3カラム構造の視覚的な整理 */
+@media screen and (min-width: 56.01rem) {
+  .book-menu .book-menu-content {
+    border-right: 1px solid var(--sf-border);
+    padding-right: 1.15rem;
+    box-shadow: -15rem 0 0 0 var(--sf-sidebar-bg), -30rem 0 0 0 var(--sf-sidebar-bg), -45rem 0 0 0 var(--sf-sidebar-bg), -60rem 0 0 0 var(--sf-sidebar-bg);
+  }
 
-/* ホバー／フォーカスでアンカーを表示 */
-article :is(h1,h2,h3,h4,h5,h6):hover .header-anchor,
-article :is(h1,h2,h3,h4,h5,h6) .header-anchor:focus {
-  opacity: 1;
-}
+  .book-toc .book-toc-content {
+    border-left: 1px solid var(--sf-border);
+    padding-left: 1.25rem;
+  }
 
-/* 見出しのテキストが長い場合の折り返しと整列 */
-article :is(h1,h2,h3,h4,h5,h6) {
-  word-break: break-word;
-  hyphens: auto;
-}
-
-/* 小さい画面での調整 */
-@media (max-width: 640px) {
-  article h1 { font-size: 1.45rem; }
-  article h2 { font-size: 1.25rem; }
-  article h3 { font-size: 1.1rem; }
-  article :is(h4,h5,h6) {
-    font-size: 0.95rem;
+  .book-page {
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
   }
 }
 
-/* 広告ユニット（記事内埋め込み・控えめレイアウト） */
+/* 左サイドバー：ライトトーン（個別攻略サイトとして親サイトと明確に差別化） */
+.book-menu .book-menu-content {
+  background-color: var(--sf-sidebar-bg);
+  color: var(--sf-text);
+}
+
+.book-menu .book-brand {
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--sf-border);
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--sf-text-strong);
+  font-feature-settings: "palt" 1;
+}
+
+.book-menu .book-brand a,
+.book-menu .book-brand a[href] {
+  color: var(--sf-text-strong);
+}
+
+.book-menu .book-brand a:hover {
+  opacity: 0.8;
+}
+
+.book-menu .book-brand::after {
+  content: "流星のロックマン2 攻略";
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--sf-accent);
+}
+
+.book-search {
+  margin: 0 0 1rem;
+}
+
+.book-search input {
+  font-size: 0.85rem;
+  padding: 0.48rem 0.65rem;
+  background: #ffffff;
+  border: 1px solid var(--sf-border-strong);
+  border-radius: 6px;
+  color: var(--sf-text-strong);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.book-search input::placeholder {
+  color: var(--sf-text-muted);
+}
+
+.book-search input:focus {
+  outline: none;
+  border-color: var(--sf-accent);
+  box-shadow: 0 0 0 2px var(--sf-accent-tint);
+}
+
+.book-search .book-search-spinner {
+  border-top-color: var(--sf-accent);
+}
+
+#book-search-results:empty {
+  display: none;
+}
+
+#book-search-results {
+  margin: 0.45rem 0 0.85rem;
+  padding: 0.25rem 0;
+  background-color: #ffffff;
+  border: 1px solid var(--sf-border-strong);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  max-height: 18rem;
+  overflow-y: auto;
+}
+
+#book-search-results::before {
+  content: "検索結果";
+  display: block;
+  padding: 0.25rem 0.7rem 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--sf-text-muted);
+  border-bottom: 1px solid var(--sf-border);
+}
+
+#book-search-results li {
+  border-bottom: 1px solid #f1f5f9;
+}
+
+#book-search-results li:last-child {
+  border-bottom: none;
+}
+
+#book-search-results li a {
+  display: block;
+  margin-top: 0;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--sf-text-strong);
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+#book-search-results li a:hover {
+  opacity: 1;
+  background-color: var(--sf-surface);
+  color: var(--sf-accent);
+}
+
+#book-search-results li small {
+  display: block;
+  padding: 0 0.7rem 0.4rem;
+  font-size: 0.72rem;
+  color: var(--sf-text-muted);
+  opacity: 1;
+}
+
+#book-search-results li small:empty {
+  display: none;
+}
+
+#book-search-results mark {
+  background: var(--sf-accent-tint);
+  color: var(--sf-accent);
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
+.book-menu nav > ul::before {
+  content: "ページ一覧";
+  display: block;
+  margin: 0.25rem 0 0.4rem 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--sf-text-muted);
+}
+
+.book-menu nav > ul > li {
+  margin-bottom: 0.12rem;
+}
+
+.book-menu nav > ul li a {
+  padding: 0.42rem 0.6rem;
+  border-radius: 6px;
+  color: var(--sf-text);
+  font-weight: 500;
+  line-height: 1.4;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.book-menu nav > ul li a:hover {
+  opacity: 1;
+  background-color: rgba(15, 23, 42, 0.05);
+  color: var(--sf-text-strong);
+}
+
+.book-menu nav > ul li a.active {
+  color: var(--sf-accent);
+  background-color: var(--sf-accent-tint);
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 var(--sf-accent);
+}
+
+.book-menu nav > ul ul {
+  padding-inline-start: 0.75rem;
+  margin: 0.1rem 0 0.35rem 0.55rem;
+  border-left: 1px solid var(--sf-border);
+}
+
+.book-menu nav > ul ul li {
+  margin-bottom: 0.08rem;
+}
+
+.book-menu nav > ul ul li a {
+  font-size: 0.82rem;
+  font-weight: 400;
+  padding: 0.32rem 0.55rem;
+  color: var(--sf-text-subtle);
+}
+
+.book-menu .ad-unit--sidebar {
+  border-top-color: var(--sf-border);
+}
+
+.book-menu .ad-unit--sidebar .ad-unit__label {
+  color: #94a3b8;
+}
+
+/* 右サイドバー（目次） */
+.book-toc nav#TableOfContents::before {
+  content: "目次";
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--sf-text-muted);
+}
+
+.book-toc nav a {
+  padding: 0.28rem 0;
+  line-height: 1.45;
+  color: var(--sf-text-subtle);
+}
+
+.book-toc nav a:hover {
+  opacity: 1;
+  color: var(--sf-accent);
+}
+
+.book-toc nav ul ul {
+  padding-inline-start: 0.9rem;
+  border-left: 1px solid var(--sf-border);
+  margin-left: 0.15rem;
+}
+
+/* パンくずリスト */
+.book-breadcrumbs {
+  margin-bottom: 0.75rem;
+  font-size: 0.8rem;
+  color: var(--sf-text-muted);
+}
+
+.book-breadcrumbs a {
+  color: var(--sf-text-subtle);
+  text-decoration: none;
+}
+
+.book-breadcrumbs a:hover {
+  color: var(--sf-accent);
+  text-decoration: underline;
+}
+
+.book-breadcrumbs [aria-current="page"] {
+  color: var(--sf-text-strong);
+  font-weight: 600;
+}
+
+/* 本文タイポグラフィ */
+.markdown {
+  line-height: 1.8;
+  font-size: 0.97rem;
+  color: var(--sf-text);
+}
+
+.markdown p {
+  margin: 0.85em 0;
+}
+
+.markdown ul,
+.markdown ol {
+  margin: 0.75em 0 1em;
+  padding-inline-start: 1.5rem;
+}
+
+.markdown li {
+  margin: 0.35em 0;
+  line-height: 1.75;
+}
+
+.markdown li > ul,
+.markdown li > ol {
+  margin: 0.25em 0 0.4em;
+}
+
+.markdown strong {
+  font-weight: 700;
+  color: var(--sf-text-strong);
+}
+
+/* 見出し：背景帯・多色使いを排し、余白と細線で階層を表現 */
+.markdown h1,
+.book-page-title {
+  margin: 0 0 1.35rem;
+  padding: 0 0 0.65rem;
+  border: none;
+  border-bottom: 2px solid var(--sf-text-strong);
+  border-radius: 0;
+  background: none;
+  font-size: 1.62rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--sf-text-strong);
+  letter-spacing: -0.01em;
+  font-feature-settings: "palt" 1;
+  word-break: break-word;
+}
+
+.markdown h1 a.anchor {
+  display: none;
+}
+
+.book-page-title-header {
+  margin-bottom: 0.25rem;
+}
+
+.markdown h2 {
+  margin-top: 2.6rem;
+  margin-bottom: 0.95rem;
+  padding: 0 0 0.4rem;
+  border: none;
+  border-bottom: 1px solid var(--sf-border-strong);
+  border-radius: 0;
+  background: none;
+  font-size: 1.32rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--sf-text-strong);
+  font-feature-settings: "palt" 1;
+  word-break: break-word;
+}
+
+.markdown h3 {
+  margin-top: 1.9rem;
+  margin-bottom: 0.6rem;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--sf-text-strong);
+  font-feature-settings: "palt" 1;
+  word-break: break-word;
+}
+
+.markdown h4 {
+  margin-top: 1.35rem;
+  margin-bottom: 0.45rem;
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--sf-text-subtle);
+}
+
+.markdown h5,
+.markdown h6 {
+  margin-top: 1.1rem;
+  margin-bottom: 0.35rem;
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--sf-text-subtle);
+}
+
+.markdown h1 a.anchor,
+.markdown h2 a.anchor,
+.markdown h3 a.anchor,
+.markdown h4 a.anchor,
+.markdown h5 a.anchor,
+.markdown h6 a.anchor {
+  color: #94a3b8;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+/* リンク */
+.markdown a {
+  color: var(--sf-accent);
+  text-decoration: underline;
+  text-decoration-color: var(--sf-accent-underline);
+  text-underline-offset: 3px;
+  transition: color 0.12s ease, text-decoration-color 0.12s ease;
+}
+
+.markdown a:hover {
+  color: var(--sf-accent-hover);
+  text-decoration-color: var(--sf-accent-hover);
+}
+
+.markdown a:visited {
+  color: var(--sf-visited);
+  text-decoration-color: rgba(91, 33, 182, 0.3);
+}
+
+/* テーブル */
+.markdown table {
+  width: 100%;
+  margin: 1.1rem 0 1.4rem;
+  font-size: 0.91rem;
+  line-height: 1.6;
+}
+
+.markdown table tr th {
+  background-color: var(--sf-surface);
+  color: var(--sf-text-strong);
+  font-weight: 600;
+  border-color: var(--sf-border);
+  padding: 0.6rem 0.85rem;
+}
+
+.markdown table tr td {
+  border-color: var(--sf-border);
+  padding: 0.6rem 0.85rem;
+}
+
+.markdown table tr:nth-child(2n) {
+  background-color: transparent;
+}
+
+/* 水平線・引用 */
+.markdown hr {
+  margin: 2rem 0;
+  background-color: var(--sf-border);
+}
+
+.markdown blockquote.book-hint {
+  margin: 1.5rem 0;
+  padding: 0.85rem 1.1rem;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  border-radius: 4px;
+}
+
+/* 広告ユニット（配置を維持しつつ、枠や主張を抑えて本文に馴染ませる） */
 .ad-unit {
-  margin: 1.25rem 0;
+  margin: 1.5rem 0;
   text-align: center;
   overflow: hidden;
 }
 
 .ad-unit--top {
-  margin: 0.75rem 0 1.25rem;
+  margin: 0.5rem 0 1.5rem;
 }
 
 .ad-unit--in-article {
-  margin: 1.75rem 0;
-  padding: 0.5rem 0;
-  border-top: 1px solid #eef0f2;
-  border-bottom: 1px solid #eef0f2;
+  margin: 2rem 0;
+  padding: 0;
+  border: none;
 }
 
 .ad-unit--bottom {
-  margin: 1.5rem 0 0.5rem;
+  margin: 1.75rem 0 0.5rem;
 }
 
 .ad-unit--sidebar {
-  margin: 1.25rem 0 0.5rem;
+  margin: 1.5rem 0 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--sf-border);
 }
 
 .ad-unit__label {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   line-height: 1.2;
-  color: #6c757d;
-  margin-bottom: 0.3rem;
-  letter-spacing: 0.04em;
+  color: #94a3b8;
+  margin-bottom: 0.35rem;
+  letter-spacing: 0.05em;
 }
 
-/* 未配信（unfilled）時に大きな空白を残さない */
 ins.adsbygoogle[data-ad-status="unfilled"],
 .ad-unit:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
   display: none !important;
 }
 
-/* モバイル幅（896px以下）では左サイドバー広告を完全非表示 */
 @media screen and (max-width: 56rem) {
   .ad-unit--sidebar {
     display: none !important;
   }
 }
 
-/* 購入CTAボックス */
+/* 記事末尾：購入案内（グラデ・バッジを廃した落ち着いたボックス） */
 .purchase-cta {
-  margin: 2rem 0 1.5rem;
-  padding: 1.1rem 1.25rem;
-  border: 1px solid rgba(31, 163, 74, 0.28);
-  border-left: 4px solid var(--accent-shinobi);
-  border-radius: 8px;
-  background: linear-gradient(135deg, rgba(31, 163, 74, 0.05), rgba(255, 190, 11, 0.06));
-}
-
-.purchase-cta__header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.45rem;
-}
-
-.purchase-cta__badge {
-  display: inline-block;
-  padding: 0.15rem 0.5rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: #ffffff;
-  background-color: var(--accent-shinobi);
-  border-radius: 4px;
+  margin: 2.5rem 0 1.75rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--sf-border);
+  border-radius: 6px;
+  background-color: var(--sf-surface);
 }
 
 .purchase-cta__title {
-  margin: 0;
-  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
+  font-size: 0.98rem;
   font-weight: 700;
-  line-height: 1.35;
+  line-height: 1.4;
+  color: var(--sf-text-strong);
 }
 
 .purchase-cta__desc {
-  margin: 0 0 0.85rem;
-  font-size: 0.88rem;
-  color: #444;
-  line-height: 1.55;
+  margin: 0 0 0.95rem;
+  font-size: 0.85rem;
+  color: var(--sf-text-subtle);
+  line-height: 1.6;
 }
 
 .purchase-cta__actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.55rem;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .purchase-cta__btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.5rem 0.9rem;
-  border-radius: 6px;
-  font-size: 0.86rem;
+  padding: 0.48rem 0.85rem;
+  border-radius: 5px;
+  font-size: 0.84rem;
   font-weight: 600;
+  line-height: 1.3;
   text-decoration: none;
-  transition: opacity 0.15s ease, transform 0.1s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
   flex: 0 1 auto;
 }
 
-.purchase-cta__btn:hover {
-  opacity: 0.88;
+.purchase-cta__btn--primary {
+  background-color: var(--sf-accent);
+  color: #ffffff !important;
+  border: 1px solid var(--sf-accent);
 }
 
-.purchase-cta__btn--primary {
-  background-color: #f59e0b;
-  color: #111827 !important;
+.purchase-cta__btn--primary:hover {
+  background-color: var(--sf-accent-hover);
+  border-color: var(--sf-accent-hover);
 }
 
 .purchase-cta__btn--secondary {
   background-color: #ffffff;
-  color: #1f2937 !important;
-  border: 1px solid #d1d5da;
+  color: var(--sf-text) !important;
+  border: 1px solid var(--sf-border-strong);
+}
+
+.purchase-cta__btn--secondary:hover {
+  border-color: var(--sf-text-muted);
+  background-color: #f1f5f9;
 }
 
 .purchase-cta__btn--guide {
-  background-color: var(--accent-shinobi);
-  color: #ffffff !important;
+  background-color: transparent;
+  color: var(--sf-accent) !important;
+  border: 1px solid transparent;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
 }
 
-/* あわせて読みたい（内部回遊ナビ） */
+.purchase-cta__btn--guide:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 記事末尾：関連ページナビ（枠装飾を抑えた静かなグリッド） */
 .related-nav {
-  margin: 1.5rem 0;
+  margin: 2rem 0 1.5rem;
 }
 
 .related-nav__heading {
-  margin: 0 0 0.7rem;
-  font-size: 1.05rem;
+  margin: 0 0 0.75rem;
+  font-size: 0.82rem;
   font-weight: 700;
-  padding-left: 0.6rem;
-  border-left: 3px solid var(--accent-dinosaur);
+  letter-spacing: 0.04em;
+  color: var(--sf-text-muted);
 }
 
 .related-nav__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 0.7rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
 }
 
 .related-nav__card {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
-  padding: 0.8rem 0.95rem;
-  border: 1px solid #e1e4e8;
+  gap: 0.3rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--sf-border);
   border-radius: 6px;
-  background-color: #fafbfc;
+  background-color: #ffffff;
   text-decoration: none;
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .related-nav__card:hover {
-  border-color: var(--accent-shinobi);
-  background-color: rgba(31, 163, 74, 0.04);
+  border-color: var(--sf-border-strong);
+  background-color: var(--sf-surface);
 }
 
 .related-nav__title {
-  font-size: 0.94rem;
+  font-size: 0.9rem;
   font-weight: 700;
-  color: #157a37;
+  line-height: 1.4;
+  color: var(--sf-text-strong);
+}
+
+.related-nav__card:hover .related-nav__title {
+  color: var(--sf-accent);
 }
 
 .related-nav__desc {
-  font-size: 0.8rem;
-  color: #555;
-  line-height: 1.45;
+  font-size: 0.78rem;
+  color: var(--sf-text-muted);
+  line-height: 1.5;
 }
 
-/* 誤情報報告ボックス */
+/* 記事末尾：誤情報報告（枠を外した控えめなフッター行） */
 .feedback-box {
-  margin: 1.5rem 0;
-  padding: 0.9rem 1.2rem;
-  border: 1px solid #d1d5da;
-  border-radius: 6px;
-  font-size: 0.9rem;
-  color: #444;
+  margin: 1.75rem 0 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--sf-border);
+  font-size: 0.82rem;
+  color: var(--sf-text-muted);
+  line-height: 1.6;
+}
+
+.feedback-box a {
+  color: var(--sf-text-subtle);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.feedback-box a:hover {
+  color: var(--sf-accent);
+}
+
+/* モバイル・タブレット調整 */
+@media (max-width: 768px) {
+  .related-nav__grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 640px) {
+  .markdown h1,
+  .book-page-title {
+    font-size: 1.4rem;
+  }
+
+  .markdown h2 {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+  }
+
+  .markdown h3 {
+    font-size: 1.04rem;
+  }
+
   .purchase-cta {
-    padding: 0.95rem 1rem;
+    padding: 1rem;
   }
 
   .purchase-cta__btn {
     width: 100%;
   }
-}
 
-/* パンくずリスト */
-.book-breadcrumbs {
-  margin-bottom: 0.75rem;
-  color: #57606a;
-}
-
-.book-breadcrumbs a {
-  color: #4b5563;
-  text-decoration: none;
-}
-
-.book-breadcrumbs a:hover {
-  text-decoration: underline;
-}
-
-.book-breadcrumbs [aria-current="page"] {
-  color: #1f2937;
-  font-weight: 600;
+  .purchase-cta__btn--guide {
+    padding: 0.45rem 0.5rem;
+  }
 }
