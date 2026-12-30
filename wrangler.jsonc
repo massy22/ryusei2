@@ -1,0 +1,31 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "chipcom-ryusei2",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-30",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "routes": [
+    {
+      "pattern": "chipcom.org/ryusei2",
+      "zone_name": "chipcom.org"
+    },
+    {
+      "pattern": "chipcom.org/ryusei2/*",
+      "zone_name": "chipcom.org"
+    }
+  ],
+  "assets": {
+    "directory": "./public",
+    "base_path": "/ryusei2",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/ryusei2/"]
+  }
+}

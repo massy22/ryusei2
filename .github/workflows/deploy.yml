@@ -1,32 +1,29 @@
-# This is a basic workflow to help you get started with Actions
-
 name: Deploy
 
-# Controls when the workflow will run
 on:
-  # Triggers the workflow on push or pull request events but only for the "main" branch
   push:
     branches: [ "main" ]
-  # pull_request:
-  #   branches: [ "main" ]
-
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
-  # This workflow contains a single job called "build"
   build_and_deploy:
-    # The type of runner that the job will run on
     runs-on: ubuntu-latest
-
-    # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
-      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v4
         with:
           submodules: recursive
           fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install dependencies & test Worker
+        run: |
+          npm ci
+          npm test
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
@@ -37,18 +34,8 @@ jobs:
       - name: Build
         run: hugo --minify
 
-      - name: Copy .htaccess to public directory
-        run: cp .htaccess public/ # .htaccess はリポジトリのルートにある
-
-      - name: List output files
-        run: ls public/
-
-      - name: FTP-Deploy-Action
-        uses: SamKirkland/FTP-Deploy-Action@2.0.0       # FTPを使ってサーバーにDeployするアクションを実行
-        env:
-          FTP_SERVER: ${{ secrets.FTP_SERVER }}         # FTPサーバーのURLを設定
-          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}     # FTPのユーザー名を設定
-          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}     # FTPのパスワードを設定
-          LOCAL_DIR: public                             # どのディレクトリのデータをアップロードするか
-          REMOTE_DIR: /public_html/chipcom.org/ryusei2  # FTPサーバのどのディレクトリにアップロードするか
-          ARGS: --delete  --parallel=10
+      - name: Deploy to Cloudflare Workers
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
