@@ -118,3 +118,11 @@ disableKinds = ["taxonomy", "term", "RSS"]
   inArticleSlot = '7283317619'
   bottomSlot = '7283317619'
   sidebarSlot = '3837585499'
+
+[params.videoGame]
+  name = '流星のロックマン2'
+  alternateName = 'Mega Man Star Force 2'
+  genre = 'アクションRPG'
+  publisher = '株式会社カプコン'
+  datePublished = '2007-11-22'
+  gamePlatform = ['Nintendo DS', 'Nintendo Switch', 'PlayStation 5', 'PlayStation 4', 'Xbox Series X/S', 'Xbox One', 'PC']
