@@ -6,6 +6,7 @@ date: 2025-11-29T21:58:42+09:00
 lastmod: 2025-11-29T21:58:42+09:00
 slug: "発売前情報"
 draft: false
+noindex: true
 weight: 40
 ---
 # 発売前情報
