@@ -1,24 +1,77 @@
 {{- if and (or .IsSection .IsPage) (not .IsHome) }}
 {{- $current := .RelPermalink -}}
+{{- $fp := "" -}}
+{{- with .File -}}
+  {{- $fp = replace .Path "\\" "/" -}}
+{{- end -}}
+
 {{- $items := slice
   (dict "path" "/docs/ストーリー攻略" "desc" "第1話〜第8話（アポロン・フレイム戦）までの攻略チャート")
+  (dict "path" "/docs/マップ" "desc" "全7地域のエリア別出現ボス・ウイルス・アイテム・依頼の逆引きまとめ")
   (dict "path" "/docs/ライブラリ" "desc" "スタンダード・メガ・ギガ・スターカードの入手先一覧")
   (dict "path" "/docs/ウェーブコマンドカード" "desc" "ウェーブコマンドカードの効果・ブランクカード入手まとめ")
   (dict "path" "/docs/ウイルス" "desc" "全ウイルスの出現エリア・入手カード一覧")
   (dict "path" "/docs/ボスキャラ" "desc" "全ボスの出現場所・EX/SP/IF攻略データ")
   (dict "path" "/docs/トライブの選び方" "desc" "ベルセルク・シノビ・ダイナソーの性能比較と違い")
 -}}
+
+{{- if findRE "^docs/(ストーリー攻略|マップ|FAQ|流星のロックマン2概要|トライブの選び方|小技)" $fp -}}
+  {{- $items = slice
+    (dict "path" "/docs/マップ" "desc" "全7地域のエリア別出現ボス・ウイルス・アイテム・依頼の逆引きまとめ")
+    (dict "path" "/docs/ストーリー攻略" "desc" "第1話〜第8話（アポロン・フレイム戦）までの攻略チャート")
+    (dict "path" "/docs/ボスキャラ" "desc" "全ボスの出現場所・EX/SP/IF攻略データ")
+    (dict "path" "/docs/FAQ-よくある質問" "desc" "進行で詰まりやすいポイントやクリア後要素のFAQ")
+    (dict "path" "/docs/HPメモリ" "desc" "電波世界・ショップ・イベントで回収できるHPメモリ一覧")
+    (dict "path" "/docs/トライブの選び方" "desc" "ベルセルク・シノビ・ダイナソーの性能比較と違い")
+    (dict "path" "/docs/サブイベント" "desc" "各地の依頼・サブイベントの解決法と報酬一覧")
+  -}}
+{{- else if findRE "^docs/(ライブラリ|ウイルス|ショップ|あんごうメール|カードトレーダー|ウェーブコマンドカード|ボスキャラ)" $fp -}}
+  {{- $items = slice
+    (dict "path" "/docs/ライブラリ" "desc" "スタンダード・メガ・ギガ・スターカードの入手先一覧")
+    (dict "path" "/docs/ウイルス" "desc" "全ウイルスの出現エリア・入手カード一覧")
+    (dict "path" "/docs/ウェーブコマンドカード" "desc" "ウェーブコマンドカードの効果・ブランクカード入手まとめ")
+    (dict "path" "/docs/ボスキャラ" "desc" "全ボスの出現場所・EX/SP/IF攻略データ")
+    (dict "path" "/docs/あんごうメール" "desc" "暗号メール一覧と報酬アイテムまとめ")
+    (dict "path" "/docs/ショップ" "desc" "各エリアの電波商人・ショップ品揃え一覧")
+    (dict "path" "/docs/マップ" "desc" "エリア別の出現ウイルス・ミステリーウェーブ逆引きマップ")
+  -}}
+{{- else if findRE "^docs/(HPメモリ|ウォーロックの武器|アビリティ|ここうのカケラ|サブイベント|称号|スターキャリア|連動イベント)" $fp -}}
+  {{- $items = slice
+    (dict "path" "/docs/サブイベント" "desc" "各地の依頼・サブイベントの解決法と報酬一覧")
+    (dict "path" "/docs/アビリティ" "desc" "アビリティウェーブの入手場所・必要リンクパワー一覧")
+    (dict "path" "/docs/ここうのカケラ" "desc" "ここうのカケラ全入手場所と報酬・ブライ関連要素")
+    (dict "path" "/docs/HPメモリ" "desc" "電波世界・ショップ・イベントで回収できるHPメモリ一覧")
+    (dict "path" "/docs/ウォーロックの武器" "desc" "各武器の性能比較と入手場所一覧")
+    (dict "path" "/docs/称号" "desc" "タイトル画面のあかし（称号）入手条件と裏ボス解放")
+    (dict "path" "/docs/マップ" "desc" "全7地域のアイテム・依頼・ショップ逆引きマップ")
+  -}}
+{{- else if findRE "^docs/(対戦情報まとめ|ベストコンボ|ちぷこんぼ5|Wi-Fi)" $fp -}}
+  {{- $items = slice
+    (dict "path" "/docs/対戦情報まとめ" "desc" "対人戦・フォルダ構築・環境考察まとめ")
+    (dict "path" "/docs/ベストコンボ" "desc" "レジェンドカード向けベストコンボまとめ")
+    (dict "path" "/docs/トライブの選び方" "desc" "ベルセルク・シノビ・ダイナソーのトライブ性能比較")
+    (dict "path" "/docs/ウェーブコマンドカード" "desc" "ウェーブコマンドカード・ブランクカード活用法")
+    (dict "path" "/docs/アビリティ" "desc" "対戦向けアビリティウェーブ一覧とリンクパワー")
+    (dict "path" "/docs/ライブラリ" "desc" "スタンダード・メガ・ギガ・スターカードの入手先一覧")
+    (dict "path" "/docs/ちぷこんぼ5" "desc" "コンボ・連携カード構成の記録まとめ")
+  -}}
+{{- end -}}
+
 <nav class="related-nav" aria-label="あわせて読みたい">
   <h2 class="related-nav__heading">あわせて読みたい攻略ページ</h2>
   <div class="related-nav__grid">
+    {{- $shown := 0 -}}
     {{- range $items }}
-      {{- $desc := .desc -}}
-      {{- with $.Site.GetPage .path }}
-        {{- if ne .RelPermalink $current }}
-        <a class="related-nav__card" href="{{ .RelPermalink }}">
-          <span class="related-nav__title">{{ .Title }}</span>
-          <span class="related-nav__desc">{{ $desc }}</span>
-        </a>
+      {{- if lt $shown 6 }}
+        {{- $desc := .desc -}}
+        {{- with $.Site.GetPage .path }}
+          {{- if ne .RelPermalink $current }}
+            {{- $shown = add $shown 1 -}}
+            <a class="related-nav__card" href="{{ .RelPermalink }}">
+              <span class="related-nav__title">{{ .Title }}</span>
+              <span class="related-nav__desc">{{ $desc }}</span>
+            </a>
+          {{- end }}
         {{- end }}
       {{- end }}
     {{- end }}
