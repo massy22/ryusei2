@@ -6,6 +6,7 @@ date: 2025-11-29T20:18:16+09:00
 lastmod: 2025-11-29T20:18:16+09:00
 slug: "HPメモリ"
 draft: false
+tableTools: "checklist"
 weight: 170
 ---
 # HPメモリ

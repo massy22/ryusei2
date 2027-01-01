@@ -6,6 +6,7 @@ date: 2025-11-29T20:45:48+09:00
 lastmod: 2025-11-29T20:45:48+09:00
 slug: "ウイルス"
 draft: false
+tableTools: "checklist"
 weight: 140
 ---
 # ウイルス
