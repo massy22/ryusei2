@@ -20,7 +20,7 @@ weight: 70
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 867 368" role="img" aria-label="裏エリア・じげんのハザマのエリア接続マップ">
+<svg viewBox="0 0 867 368" style="min-width:720px" role="group" aria-label="裏エリア・じげんのハザマのエリア接続マップ">
 <path d="M 176.0 109.5 C 193.0 109.5, 193.0 24.0, 210.0 24.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 176.0 109.5 C 193.0 109.5, 193.0 195.0, 210.0 195.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 383.0 195.0 C 400.0 195.0, 400.0 62.0, 417.0 62.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
@@ -128,6 +128,7 @@ weight: 70
 
 ### 裏コダマタウンの電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span></div>
+
 - 接続先: [こわれたバスていの電波](#こわれたバスていの電波) / [じげんのハザマ1](#じげんのハザマ1) ｜ 他地域へ: [コダマタウン](../コダマタウン/)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -149,6 +150,7 @@ weight: 70
 
 ### こわれたバスていの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: 裏コダマタウンの電波</span></div>
+
 - 接続元: [裏コダマタウンの電波](#裏コダマタウンの電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -163,6 +165,7 @@ weight: 70
 
 ### じげんのハザマ1
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: 裏コダマタウンの電波</span></div>
+
 - 接続元: [裏コダマタウンの電波](#裏コダマタウンの電波) ｜ 接続先: [じげんのハザマ2](#じげんのハザマ2) / [裏ロッポンドーヒルズの電波](#裏ロッポンドーヒルズの電波) / [裏TKタワー2の電波](#裏tkタワー2の電波) / [裏ゲレンデ2の電波](#裏ゲレンデ2の電波) / [裏ドッシーのいりえの電波](#裏ドッシーのいりえの電波) / [裏ドンブラー湖2の電波](#裏ドンブラー湖2の電波) / [裏ナンスカちじょうえの電波](#裏ナンスカちじょうえの電波) / [裏ナンスカいせき2の電波](#裏ナンスカいせき2の電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -194,6 +197,7 @@ weight: 70
 
 ### じげんのハザマ2
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: じげんのハザマ1</span></div>
+
 - 接続元: [じげんのハザマ1](#じげんのハザマ1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -227,6 +231,7 @@ weight: 70
 
 ### 裏ロッポンドーヒルズの電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: じげんのハザマ1</span></div>
+
 - 接続元: [じげんのハザマ1](#じげんのハザマ1) ｜ 接続先: [こわれたディスプレイの電波](#こわれたディスプレイの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -245,6 +250,7 @@ weight: 70
 
 ### こわれたディスプレイの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: 裏ロッポンドーヒルズの電波</span></div>
+
 - 接続元: [裏ロッポンドーヒルズの電波](#裏ロッポンドーヒルズの電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -260,6 +266,7 @@ weight: 70
 
 ### 裏TKタワー2の電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge sf-area-badge--shop">ショップあり</span><span class="sf-area-badge">接続元: じげんのハザマ1</span></div>
+
 - 接続元: [じげんのハザマ1](#じげんのハザマ1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -296,6 +303,7 @@ weight: 70
 
 ### 裏ゲレンデ2の電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: じげんのハザマ1</span></div>
+
 - 接続元: [じげんのハザマ1](#じげんのハザマ1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -317,6 +325,7 @@ weight: 70
 
 ### 裏ドッシーのいりえの電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: じげんのハザマ1</span></div>
+
 - 接続元: [じげんのハザマ1](#じげんのハザマ1) ｜ 接続先: [とまったふうしゃの電波](#とまったふうしゃの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -334,6 +343,7 @@ weight: 70
 
 ### とまったふうしゃの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: 裏ドッシーのいりえの電波</span></div>
+
 - 接続元: [裏ドッシーのいりえの電波](#裏ドッシーのいりえの電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -341,6 +351,7 @@ weight: 70
 
 ### 裏ドンブラー湖2の電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: じげんのハザマ1</span></div>
+
 - 接続元: [じげんのハザマ1](#じげんのハザマ1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -360,6 +371,7 @@ weight: 70
 
 ### 裏ナンスカちじょうえの電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: じげんのハザマ1</span></div>
+
 - 接続元: [じげんのハザマ1](#じげんのハザマ1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -382,6 +394,7 @@ weight: 70
 
 ### 裏ナンスカいせき2の電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: じげんのハザマ1</span></div>
+
 - 接続元: [じげんのハザマ1](#じげんのハザマ1) ｜ 接続先: [ナンスカのオトメの電波](#ナンスカのオトメの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -398,6 +411,7 @@ weight: 70
 
 ### ナンスカのオトメの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: 裏ナンスカいせき2の電波</span></div>
+
 - 接続元: [裏ナンスカいせき2の電波](#裏ナンスカいせき2の電波)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）

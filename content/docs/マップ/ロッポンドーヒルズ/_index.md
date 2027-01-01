@@ -20,7 +20,7 @@ weight: 20
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 1035 330" role="img" aria-label="ロッポンドーヒルズのエリア接続マップ">
+<svg viewBox="0 0 1035 330" style="min-width:720px" role="group" aria-label="ロッポンドーヒルズのエリア接続マップ">
 <path d="M 137.0 90.5 C 154.0 90.5, 154.0 24.0, 171.0 24.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 137.0 90.5 C 154.0 90.5, 154.0 157.0, 171.0 157.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 344.0 157.0 C 361.0 157.0, 361.0 62.0, 378.0 62.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
@@ -131,6 +131,7 @@ weight: 20
 
 ### デンパひょうしきの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ヒルズ前どおり</span></div>
+
 - 接続元: [ヒルズ前どおり](#ヒルズ前どおり)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -143,6 +144,7 @@ weight: 20
 
 ### ロッポンドーヒルズ
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ヒルズ前どおり</span></div>
+
 - 接続元: [ヒルズ前どおり](#ヒルズ前どおり) ｜ 接続先: [メインディスプレイの電波](#メインディスプレイの電波) / [サブディスプレイの電波](#サブディスプレイの電波) / [ショッピングプラザ](#ショッピングプラザ) / [TKタワー1](#tkタワー1)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -160,6 +162,7 @@ weight: 20
 
 ### メインディスプレイの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ロッポンドーヒルズ</span></div>
+
 - 接続元: [ロッポンドーヒルズ](#ロッポンドーヒルズ)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -172,6 +175,7 @@ weight: 20
 
 ### サブディスプレイの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ロッポンドーヒルズ</span></div>
+
 - 接続元: [ロッポンドーヒルズ](#ロッポンドーヒルズ)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -184,6 +188,7 @@ weight: 20
 
 ### ショッピングプラザ
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--shop">ショップあり</span><span class="sf-area-badge">接続元: ロッポンドーヒルズ</span></div>
+
 - 接続元: [ロッポンドーヒルズ](#ロッポンドーヒルズ) ｜ 接続先: [カンシカメラの電波](#カンシカメラの電波) / [えいがかん](#えいがかん)
 
 **入手アイテム・ミステリーウェーブ**
@@ -210,6 +215,7 @@ weight: 20
 
 ### カンシカメラの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ショッピングプラザ</span></div>
+
 - 接続元: [ショッピングプラザ](#ショッピングプラザ)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -222,6 +228,7 @@ weight: 20
 
 ### えいがかん
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ショッピングプラザ</span></div>
+
 - 接続元: [ショッピングプラザ](#ショッピングプラザ) ｜ 接続先: [いちゃいちゃシートの電波](#いちゃいちゃシートの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -237,6 +244,7 @@ weight: 20
 
 ### いちゃいちゃシートの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: えいがかん</span></div>
+
 - 接続元: [えいがかん](#えいがかん)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -249,6 +257,7 @@ weight: 20
 
 ### TKタワー1
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ロッポンドーヒルズ</span></div>
+
 - 接続元: [ロッポンドーヒルズ](#ロッポンドーヒルズ) ｜ 接続先: [びじゅつかん](#びじゅつかん) / [ふるいそうがんきょうの電波](#ふるいそうがんきょうの電波) / [TKタワー2](#tkタワー2)
 
 **入手アイテム・ミステリーウェーブ**
@@ -270,6 +279,7 @@ weight: 20
 
 ### びじゅつかん
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: TKタワー1</span></div>
+
 - 接続元: [TKタワー1](#tkタワー1)
 
 **入手アイテム・ミステリーウェーブ**
@@ -287,6 +297,7 @@ weight: 20
 
 ### ふるいそうがんきょうの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: TKタワー1</span></div>
+
 - 接続元: [TKタワー1](#tkタワー1)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -300,6 +311,7 @@ weight: 20
 
 ### TKタワー2
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: TKタワー1</span></div>
+
 - 接続元: [TKタワー1](#tkタワー1) ｜ 接続先: [カンリシステムの電波](#カンリシステムの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -322,6 +334,7 @@ weight: 20
 
 ### カンリシステムの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: TKタワー2</span></div>
+
 - 接続元: [TKタワー2](#tkタワー2)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）

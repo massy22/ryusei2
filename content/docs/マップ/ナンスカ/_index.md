@@ -20,7 +20,7 @@ weight: 50
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 901 254" role="img" aria-label="ナンスカのエリア接続マップ">
+<svg viewBox="0 0 901 254" style="min-width:720px" role="group" aria-label="ナンスカのエリア接続マップ">
 <path d="M 126.0 100.0 C 143.0 100.0, 143.0 24.0, 160.0 24.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 126.0 100.0 C 143.0 100.0, 143.0 62.0, 160.0 62.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 126.0 100.0 C 143.0 100.0, 143.0 100.0, 160.0 100.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
@@ -116,6 +116,7 @@ weight: 50
 
 ### ムーのぞうの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ナンスカ</span></div>
+
 - 接続元: [ナンスカ](#ナンスカ)
 
 **入手アイテム・ミステリーウェーブ**
@@ -133,6 +134,7 @@ weight: 50
 
 ### でんりゅうイワの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ナンスカ</span></div>
+
 - 接続元: [ナンスカ](#ナンスカ)
 
 **入手アイテム・ミステリーウェーブ**
@@ -146,6 +148,7 @@ weight: 50
 
 ### ナンスカのスカイウェーブ
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ナンスカ</span></div>
+
 - 接続元: [ナンスカ](#ナンスカ) ｜ 他地域へ: [コダマタウンのスカイウェーブ](../コダマタウン/)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -170,6 +173,7 @@ weight: 50
 
 ### ナンスカちじょうえ
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ナンスカ</span></div>
+
 - 接続元: [ナンスカ](#ナンスカ) ｜ 接続先: [アンモナイトの電波](#アンモナイトの電波) / [こだいトンボの電波](#こだいトンボの電波) / [ナンスカいせき1](#ナンスカいせき1)
 
 **入手アイテム・ミステリーウェーブ**
@@ -197,6 +201,7 @@ weight: 50
 
 ### アンモナイトの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ナンスカちじょうえ</span></div>
+
 - 接続元: [ナンスカちじょうえ](#ナンスカちじょうえ)
 
 **入手アイテム・ミステリーウェーブ**
@@ -212,6 +217,7 @@ weight: 50
 
 ### こだいトンボの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ナンスカちじょうえ</span></div>
+
 - 接続元: [ナンスカちじょうえ](#ナンスカちじょうえ)
 
 **入手アイテム・ミステリーウェーブ**
@@ -228,6 +234,7 @@ weight: 50
 
 ### ナンスカいせき1
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ナンスカちじょうえ</span></div>
+
 - 接続元: [ナンスカちじょうえ](#ナンスカちじょうえ) ｜ 接続先: [ナンスカいせき2](#ナンスカいせき2)
 
 **入手アイテム・ミステリーウェーブ**
@@ -246,6 +253,7 @@ weight: 50
 
 ### ナンスカいせき2
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ナンスカいせき1</span></div>
+
 - 接続元: [ナンスカいせき1](#ナンスカいせき1) ｜ 接続先: [せいなるほのおの電波](#せいなるほのおの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -267,6 +275,7 @@ weight: 50
 
 ### せいなるほのおの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ナンスカいせき2</span></div>
+
 - 接続元: [ナンスカいせき2](#ナンスカいせき2)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）

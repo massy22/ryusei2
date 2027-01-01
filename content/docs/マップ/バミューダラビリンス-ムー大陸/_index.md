@@ -20,7 +20,7 @@ weight: 60
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 1062 216" role="img" aria-label="バミューダラビリンス・ムー大陸のエリア接続マップ">
+<svg viewBox="0 0 1062 216" style="min-width:720px" role="group" aria-label="バミューダラビリンス・ムー大陸のエリア接続マップ">
 <path d="M 176.0 59.6 C 193.0 59.6, 193.0 24.0, 210.0 24.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 176.0 59.6 C 193.0 59.6, 193.0 95.2, 210.0 95.2" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 383.0 95.2 C 400.0 95.2, 400.0 95.2, 417.0 95.2" fill="none" stroke="#94a3b8" stroke-width="1.6" />
@@ -96,6 +96,7 @@ weight: 60
 
 ### バミューダラビリンス
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span></div>
+
 - 接続先: [オリヒメのアジトの電波](#オリヒメのアジトの電波) / [てんくうのだいかいだん](#てんくうのだいかいだん) ｜ 他地域へ: [コダマタウンのスカイウェーブ](../コダマタウン/)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -123,6 +124,7 @@ weight: 60
 
 ### オリヒメのアジトの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: バミューダラビリンス</span></div>
+
 - 接続元: [バミューダラビリンス](#バミューダラビリンス)
 
 **入手アイテム・ミステリーウェーブ**
@@ -140,6 +142,7 @@ weight: 60
 
 ### てんくうのだいかいだん
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: バミューダラビリンス</span></div>
+
 - 接続元: [バミューダラビリンス](#バミューダラビリンス) ｜ 接続先: [ムーたいりく](#ムーたいりく)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -161,6 +164,7 @@ weight: 60
 
 ### ムーたいりく
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: てんくうのだいかいだん</span></div>
+
 - 接続元: [てんくうのだいかいだん](#てんくうのだいかいだん) ｜ 接続先: [シンカンのぞうの電波](#シンカンのぞうの電波) / [へいしの間](#へいしの間)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -178,6 +182,7 @@ weight: 60
 
 ### シンカンのぞうの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ムーたいりく</span></div>
+
 - 接続元: [ムーたいりく](#ムーたいりく)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -190,6 +195,7 @@ weight: 60
 
 ### へいしの間
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ムーたいりく</span></div>
+
 - 接続元: [ムーたいりく](#ムーたいりく) ｜ 接続先: [エランドの電波](#エランドの電波) / [ゆりかごの間](#ゆりかごの間)
 
 **入手アイテム・ミステリーウェーブ**
@@ -210,6 +216,7 @@ weight: 60
 
 ### エランドの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: へいしの間</span></div>
+
 - 接続元: [へいしの間](#へいしの間)
 
 **入手アイテム・ミステリーウェーブ**
@@ -225,6 +232,7 @@ weight: 60
 
 ### ゆりかごの間
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: へいしの間</span></div>
+
 - 接続元: [へいしの間](#へいしの間) ｜ 接続先: [モンショウの電波](#モンショウの電波) / [大神殿](#大神殿)
 
 **入手アイテム・ミステリーウェーブ**
@@ -246,6 +254,7 @@ weight: 60
 
 ### モンショウの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ゆりかごの間</span></div>
+
 - 接続元: [ゆりかごの間](#ゆりかごの間)
 
 **入手アイテム・ミステリーウェーブ**
@@ -261,6 +270,7 @@ weight: 60
 
 ### 大神殿
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ゆりかごの間</span></div>
+
 - 接続元: [ゆりかごの間](#ゆりかごの間)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーデータ等の情報提供はページ下部フォームから歓迎しています）。
 

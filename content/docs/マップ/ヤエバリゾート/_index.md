@@ -20,7 +20,7 @@ weight: 30
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 1022 368" role="img" aria-label="ヤエバリゾートのエリア接続マップ">
+<svg viewBox="0 0 1022 368" style="min-width:720px" role="group" aria-label="ヤエバリゾートのエリア接続マップ">
 <path d="M 137.0 142.8 C 154.0 142.8, 154.0 24.0, 171.0 24.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 137.0 142.8 C 154.0 142.8, 154.0 62.0, 171.0 62.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 137.0 142.8 C 154.0 142.8, 154.0 138.0, 171.0 138.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
@@ -142,6 +142,7 @@ weight: 30
 
 ### フンスイデンパの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ヤエバリゾート</span></div>
+
 - 接続元: [ヤエバリゾート](#ヤエバリゾート)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -154,6 +155,7 @@ weight: 30
 
 ### ユキダルマの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ヤエバリゾート</span></div>
+
 - 接続元: [ヤエバリゾート](#ヤエバリゾート)
 
 **入手アイテム・ミステリーウェーブ**
@@ -168,6 +170,7 @@ weight: 30
 
 ### リゾートホテル
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ヤエバリゾート</span></div>
+
 - 接続元: [ヤエバリゾート](#ヤエバリゾート) ｜ 接続先: [しゅくはくパネルの電波](#しゅくはくパネルの電波) / [おみやげパネルの電波](#おみやげパネルの電波) / [スウィートルーム](#スウィートルーム)
 
 **入手アイテム・ミステリーウェーブ**
@@ -185,6 +188,7 @@ weight: 30
 
 ### しゅくはくパネルの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: リゾートホテル</span></div>
+
 - 接続元: [リゾートホテル](#リゾートホテル)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -196,6 +200,7 @@ weight: 30
 
 ### おみやげパネルの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: リゾートホテル</span></div>
+
 - 接続元: [リゾートホテル](#リゾートホテル)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -208,6 +213,7 @@ weight: 30
 
 ### スウィートルーム
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: リゾートホテル</span></div>
+
 - 接続元: [リゾートホテル](#リゾートホテル) ｜ 接続先: [てんがいベッドの電波](#てんがいベッドの電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -215,11 +221,13 @@ weight: 30
 
 ### てんがいベッドの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: スウィートルーム</span></div>
+
 - 接続元: [スウィートルーム](#スウィートルーム)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーデータ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### グルメタウン
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ヤエバリゾート</span></div>
+
 - 接続元: [ヤエバリゾート](#ヤエバリゾート) ｜ 接続先: [きょだいてっぱんの電波](#きょだいてっぱんの電波) / [わすれさられたこおりのぞうの電波](#わすれさられたこおりのぞうの電波) / [ゲレンデ1](#ゲレンデ1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -239,6 +247,7 @@ weight: 30
 
 ### きょだいてっぱんの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: グルメタウン</span></div>
+
 - 接続元: [グルメタウン](#グルメタウン)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -251,6 +260,7 @@ weight: 30
 
 ### わすれさられたこおりのぞうの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: グルメタウン</span></div>
+
 - 接続元: [グルメタウン](#グルメタウン)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -264,6 +274,7 @@ weight: 30
 
 ### ゲレンデ1
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: グルメタウン</span></div>
+
 - 接続元: [グルメタウン](#グルメタウン) ｜ 接続先: [クリスマスツリーの電波](#クリスマスツリーの電波) / [ゲレンデ2](#ゲレンデ2)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -285,6 +296,7 @@ weight: 30
 
 ### クリスマスツリーの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ゲレンデ1</span></div>
+
 - 接続元: [ゲレンデ1](#ゲレンデ1)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -297,6 +309,7 @@ weight: 30
 
 ### ゲレンデ2
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ゲレンデ1</span></div>
+
 - 接続元: [ゲレンデ1](#ゲレンデ1) ｜ 接続先: [こわれたリフトの電波](#こわれたリフトの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -318,6 +331,7 @@ weight: 30
 
 ### こわれたリフトの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ゲレンデ2</span></div>
+
 - 接続元: [ゲレンデ2](#ゲレンデ2)
 
 **入手アイテム・ミステリーウェーブ**

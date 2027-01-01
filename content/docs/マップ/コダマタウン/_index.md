@@ -20,7 +20,7 @@ weight: 10
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 752 444" role="img" aria-label="コダマタウンのエリア接続マップ">
+<svg viewBox="0 0 752 444" style="min-width:720px" role="group" aria-label="コダマタウンのエリア接続マップ">
 <path d="M 126.0 223.5 C 143.0 223.5, 143.0 43.0, 160.0 43.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 372.0 43.0 C 389.0 43.0, 389.0 24.0, 406.0 24.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 579.0 24.0 C 596.0 24.0, 596.0 24.0, 613.0 24.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
@@ -161,6 +161,7 @@ weight: 10
 
 ### スバルのリビング
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン) ｜ 接続先: [スバルの部屋](#スバルの部屋) / [テレビの電波](#テレビの電波)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -176,6 +177,7 @@ weight: 10
 
 ### スバルの部屋
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: スバルのリビング</span></div>
+
 - 接続元: [スバルのリビング](#スバルのリビング) ｜ 接続先: [パソコンの電波](#パソコンの電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -193,6 +195,7 @@ weight: 10
 
 ### パソコンの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: スバルの部屋</span></div>
+
 - 接続元: [スバルの部屋](#スバルの部屋)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -206,6 +209,7 @@ weight: 10
 
 ### テレビの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: スバルのリビング</span></div>
+
 - 接続元: [スバルのリビング](#スバルのリビング)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -216,6 +220,7 @@ weight: 10
 
 ### いいんちょうのへや
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン) ｜ 接続先: [オシャレタンスの電波](#オシャレタンスの電波)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -228,6 +233,7 @@ weight: 10
 
 ### オシャレタンスの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: いいんちょうのへや</span></div>
+
 - 接続元: [いいんちょうのへや](#いいんちょうのへや)
 
 **入手アイテム・ミステリーウェーブ**
@@ -243,6 +249,7 @@ weight: 10
 
 ### ゴン太のへや
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン) ｜ 接続先: [ごちゃごちゃハコの電波](#ごちゃごちゃハコの電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -257,6 +264,7 @@ weight: 10
 
 ### ごちゃごちゃハコの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ゴン太のへや</span></div>
+
 - 接続元: [ゴン太のへや](#ゴン太のへや)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -271,6 +279,7 @@ weight: 10
 
 ### キザマロの部屋
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン) ｜ 接続先: [ふみだいの電波](#ふみだいの電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -285,6 +294,7 @@ weight: 10
 
 ### ふみだいの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: キザマロの部屋</span></div>
+
 - 接続元: [キザマロの部屋](#キザマロの部屋)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -298,6 +308,7 @@ weight: 10
 
 ### BIGWAVE
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge sf-area-badge--shop">ショップあり</span><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン) ｜ 接続先: [ワゴンセールの電波](#ワゴンセールの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -315,6 +326,7 @@ weight: 10
 
 ### ワゴンセールの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: BIGWAVE</span></div>
+
 - 接続元: [BIGWAVE](#bigwave)
 
 **入手アイテム・ミステリーウェーブ**
@@ -322,6 +334,7 @@ weight: 10
 
 ### あかポストの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -333,6 +346,7 @@ weight: 10
 
 ### オンスイプールの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -345,6 +359,7 @@ weight: 10
 
 ### イヌごやの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン)
 
 **入手アイテム・ミステリーウェーブ**
@@ -358,6 +373,7 @@ weight: 10
 
 ### カンバンの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -369,6 +385,7 @@ weight: 10
 
 ### コダマタウンのスカイウェーブ
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: コダマタウン</span></div>
+
 - 接続元: [コダマタウン](#コダマタウン) ｜ 他地域へ: [ドンブラー村のスカイウェーブ](../ドンブラー村/) / [ナンスカのスカイウェーブ](../ナンスカ/) / [バミューダラビリンス](../バミューダラビリンス-ムー大陸/)
 
 **入手アイテム・ミステリーウェーブ**

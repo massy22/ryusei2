@@ -884,6 +884,11 @@ ins.adsbygoogle[data-ad-status="unfilled"],
   box-shadow: 0 0 0 2px var(--sf-accent-tint);
 }
 
+.sf-table-tools__input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .sf-table-tools__clear {
   position: absolute;
   top: 50%;
@@ -1096,8 +1101,10 @@ ins.adsbygoogle[data-ad-status="unfilled"],
   height: auto;
 }
 
-.sf-map-node {
+.sf-map-node,
+.markdown a.sf-map-node {
   cursor: pointer;
+  text-decoration: none;
   transition: opacity 0.15s ease;
 }
 

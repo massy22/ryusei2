@@ -20,7 +20,7 @@ weight: 40
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 966 368" role="img" aria-label="ドンブラー村のエリア接続マップ">
+<svg viewBox="0 0 966 368" style="min-width:720px" role="group" aria-label="ドンブラー村のエリア接続マップ">
 <path d="M 126.0 138.0 C 143.0 138.0, 143.0 24.0, 160.0 24.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 126.0 138.0 C 143.0 138.0, 143.0 62.0, 160.0 62.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
 <path d="M 126.0 138.0 C 143.0 138.0, 143.0 100.0, 160.0 100.0" fill="none" stroke="#94a3b8" stroke-width="1.6" />
@@ -141,6 +141,7 @@ weight: 40
 
 ### フランクフルトやの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドンブラー村</span></div>
+
 - 接続元: [ドンブラー村](#ドンブラー村)
 
 **入手アイテム・ミステリーウェーブ**
@@ -155,6 +156,7 @@ weight: 40
 
 ### ハウスセキュリティの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドンブラー村</span></div>
+
 - 接続元: [ドンブラー村](#ドンブラー村)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -166,6 +168,7 @@ weight: 40
 
 ### クックドゥドゥルドゥの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドンブラー村</span></div>
+
 - 接続元: [ドンブラー村](#ドンブラー村)
 
 **入手アイテム・ミステリーウェーブ**
@@ -174,6 +177,7 @@ weight: 40
 
 ### ドンブラー村のスカイウェーブ
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドンブラー村</span></div>
+
 - 接続元: [ドンブラー村](#ドンブラー村) ｜ 他地域へ: [コダマタウンのスカイウェーブ](../コダマタウン/)
 
 **入手アイテム・ミステリーウェーブ**
@@ -194,6 +198,7 @@ weight: 40
 
 ### ドッシーのいりえ
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ドンブラー村</span></div>
+
 - 接続元: [ドンブラー村](#ドンブラー村) ｜ 接続先: [カンシひつじの電波](#カンシひつじの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -217,6 +222,7 @@ weight: 40
 
 ### カンシひつじの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドッシーのいりえ</span></div>
+
 - 接続元: [ドッシーのいりえ](#ドッシーのいりえ)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -228,6 +234,7 @@ weight: 40
 
 ### てんぼうだい
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドンブラー村</span></div>
+
 - 接続元: [ドンブラー村](#ドンブラー村) ｜ 接続先: [そうがんきょうの電波](#そうがんきょうの電波) / [ドンブラー湖1の電波](#ドンブラー湖1の電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -250,6 +257,7 @@ weight: 40
 
 ### そうがんきょうの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: てんぼうだい</span></div>
+
 - 接続元: [てんぼうだい](#てんぼうだい)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -262,6 +270,7 @@ weight: 40
 
 ### ドンブラー湖1の電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: てんぼうだい</span></div>
+
 - 接続元: [てんぼうだい](#てんぼうだい) ｜ 接続先: [おうかんの電波](#おうかんの電波) / [ちんぼつせんの電波](#ちんぼつせんの電波) / [ドンブラー湖2の電波](#ドンブラー湖2の電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -283,6 +292,7 @@ weight: 40
 
 ### おうかんの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドンブラー湖1の電波</span></div>
+
 - 接続元: [ドンブラー湖1の電波](#ドンブラー湖1の電波)
 
 **入手アイテム・ミステリーウェーブ**
@@ -290,6 +300,7 @@ weight: 40
 
 ### ちんぼつせんの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドンブラー湖1の電波</span></div>
+
 - 接続元: [ドンブラー湖1の電波](#ドンブラー湖1の電波)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -302,6 +313,7 @@ weight: 40
 
 ### ドンブラー湖2の電波
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ドンブラー湖1の電波</span></div>
+
 - 接続元: [ドンブラー湖1の電波](#ドンブラー湖1の電波) ｜ 接続先: [ミスター・タコの電波](#ミスタータコの電波)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -330,6 +342,7 @@ weight: 40
 
 ### ミスター・タコの電波
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ドンブラー湖2の電波</span></div>
+
 - 接続元: [ドンブラー湖2の電波](#ドンブラー湖2の電波)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーデータ等の情報提供はページ下部フォームから歓迎しています）。
 
